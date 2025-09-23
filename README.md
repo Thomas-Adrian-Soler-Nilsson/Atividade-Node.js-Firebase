@@ -3,11 +3,11 @@
 - **Firebase Realtime Database** via **Firebase Web SDK (modular)** usado nos **controllers**.
 - Arquitetura **MVC**: rotas → controllers → DB. Views **EJS** apenas renderizam.
 - **Bootstrap 5** via CDN e **express-ejs-layouts** para layout base.
-- **💼Colaboradores💼**
+- **💼Colaboradores:**
 
-    Samuel Amate
+    Samuel Amate(https://github.com/Samuel Amate)
 
-    Thomas Adrian
+    Thomas Adrian(https://github.com/Thomas-Adrian-Soler-Nilsson)
   
 > ⚠️ Observação de segurança: Usar Web SDK no servidor expõe `apiKey` (que não é um segredo, mas a configuração do projeto é pública). **Recomenda-se** utilizar regras do Realtime Database adequadas (ou considerar Admin SDK quando possível).
 
@@ -48,6 +48,7 @@ public/       # assets estáticos
     ".write": true
   }
 }
+
 
 
 
