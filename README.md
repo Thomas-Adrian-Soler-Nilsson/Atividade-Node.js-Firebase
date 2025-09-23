@@ -4,7 +4,7 @@
 - Arquitetura **MVC**: rotas → controllers → DB. Views **EJS** apenas renderizam.
 - **Bootstrap 5** via CDN e **express-ejs-layouts** para layout base.
   
-  **Colaboradores**
+  -**💼Colaboradores💼**
 
     Samuel Amate
 
@@ -49,3 +49,4 @@ public/       # assets estáticos
     ".write": true
   }
 }
+
