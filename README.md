@@ -1,7 +1,7 @@
 # CRUD 🔥Firebase MVC (Web SDK) — 🌐Node.js + Express + EJS + 🅱️Bootstrap
 
 - **🔥Firebase Realtime Database** via **Firebase Web SDK (modular)** usado nos **controllers**.
-- Arquitetura **MVC**: rotas → controllers → DB. Views **EJS** apenas renderizam.
+- 🔀Arquitetura **MVC**: rotas → controllers → DB. Views **EJS** apenas renderizam.
 - **🅱️Bootstrap 5** via CDN e **express-ejs-layouts** para layout base.
 - **💼Colaboradores:**
 
@@ -51,6 +51,7 @@ public/       # assets estáticos
     ".write": true
   }
 }
+
 
 
 
