@@ -9,7 +9,7 @@
 
     Thomas Adrian(https://github.com/Thomas-Adrian-Soler-Nilsson)
   
-- **Link do Render**
+- **Link do Render:**
     https://react-aulas-pam.onrender.com/
   
 > ⚠️ Observação de segurança: Usar Web SDK no servidor expõe `apiKey` (que não é um segredo, mas a configuração do projeto é pública). **Recomenda-se** utilizar regras do Realtime Database adequadas (ou considerar Admin SDK quando possível).
@@ -51,6 +51,7 @@ public/       # assets estáticos
     ".write": true
   }
 }
+
 
 
 
